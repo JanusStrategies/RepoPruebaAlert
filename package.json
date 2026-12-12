@@ -1,0 +1,9 @@
+{
+  "name": "prueba-dependabot",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Archivo de prueba: dependencia vulnerable conocida para verificar las alertas de Dependabot.",
+  "dependencies": {
+    "lodash": "4.17.15"
+  }
+}
